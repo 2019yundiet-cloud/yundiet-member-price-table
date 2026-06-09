@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026-06-09T00:56:40.985Z",
+  "current_homepage_price_policy": "현재 홈페이지가는 변경하지 않음",
+  "requested_change_summary": [
+    "상품ID 672: 회원가 5,740원 항목은 5,690원으로 변경",
+    "상품ID 672: 회원가 6,090원 항목은 5,890원으로 변경",
+    "상품ID 1214/1125: 홈페이지가보다 낮도록 5%-10% 할인 기준으로 회원가 재계산",
+    "상품ID 675: 센터가 없이 회원가 설정",
+    "상품ID 650/535: 판매 제외로 표에서 삭제",
+    "회원가에 현재 홈페이지가 대비 할인율 추가"
+  ],
+  "removed_product_ids": [
+    "650",
+    "535"
+  ],
+  "removed_rows": 8,
+  "changed_fields": [
+    {
+      "row_no": 1,
+      "product_idx": "672",
+      "option_name": "[BEST] 직화 제육볶음(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 5740,
+      "after": 5690,
+      "reason": "사용자 지정 회원가: 기존 5,740원 상품은 5,690원으로 변경"
+    },
+    {
+      "row_no": 2,
+      "product_idx": "672",
+      "option_name": "[BEST]단짠 불고기(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 5740,
+      "after": 5690,
+      "reason": "사용자 지정 회원가: 기존 5,740원 상품은 5,690원으로 변경"
+    },
+    {
+      "row_no": 3,
+      "product_idx": "672",
+      "option_name": "[L]그릴드 저당함박(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 5740,
+      "after": 5690,
+      "reason": "사용자 지정 회원가: 기존 5,740원 상품은 5,690원으로 변경"
+    },
+    {
+      "row_no": 4,
+      "product_idx": "672",
+      "option_name": "[L]그릴드 훈제오리(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 5740,
+      "after": 5690,
+      "reason": "사용자 지정 회원가: 기존 5,740원 상품은 5,690원으로 변경"
+    },
+    {
+      "row_no": 6,
+      "product_idx": "672",
+      "option_name": "[L]데리야끼 함박스테이크",
+      "field": "member_purchase_price_krw",
+      "before": 6090,
+      "after": 5890,
+      "reason": "사용자 지정 회원가: 기존 6,090원 상품은 5,890원으로 변경"
+    },
+    {
+      "row_no": 8,
+      "product_idx": "672",
+      "option_name": "[L]바베큐 함박스테이크",
+      "field": "member_purchase_price_krw",
+      "before": 6090,
+      "after": 5890,
+      "reason": "사용자 지정 회원가: 기존 6,090원 상품은 5,890원으로 변경"
+    },
+    {
+      "row_no": 10,
+      "product_idx": "672",
+      "option_name": "[L]볼케이노 함박스테이크",
+      "field": "member_purchase_price_krw",
+      "before": 6090,
+      "after": 5890,
+      "reason": "사용자 지정 회원가: 기존 6,090원 상품은 5,890원으로 변경"
+    },
+    {
+      "row_no": 12,
+      "product_idx": "672",
+      "option_name": "[L]블랙알리오 함박스테이크",
+      "field": "member_purchase_price_krw",
+      "before": 6090,
+      "after": 5890,
+      "reason": "사용자 지정 회원가: 기존 6,090원 상품은 5,890원으로 변경"
+    },
+    {
+      "row_no": 14,
+      "product_idx": "672",
+      "option_name": "[L]양념치킨 함박스테이크",
+      "field": "member_purchase_price_krw",
+      "before": 6090,
+      "after": 5890,
+      "reason": "사용자 지정 회원가: 기존 6,090원 상품은 5,890원으로 변경"
+    },
+    {
+      "row_no": 23,
+      "product_idx": "1214",
+      "option_name": "저당 불고기 20팩",
+      "field": "member_purchase_price_krw",
+      "before": 41750,
+      "after": 39900,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 23,
+      "product_idx": "1214",
+      "option_name": "저당 불고기 20팩",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 41500,
+      "after": 39800,
+      "reason": "회원가 5% 할인 적용 후 가격순서 유지를 위해 센터/선생님가를 회원가 아래로 재조정"
+    },
+    {
+      "row_no": 27,
+      "product_idx": "1214",
+      "option_name": "저당 제육 10팩",
+      "field": "member_purchase_price_krw",
+      "before": 22650,
+      "after": 21850,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 27,
+      "product_idx": "1214",
+      "option_name": "저당 제육 10팩",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 22300,
+      "after": 21700,
+      "reason": "회원가 5% 할인 적용 후 가격순서 유지를 위해 센터/선생님가를 회원가 아래로 재조정"
+    },
+    {
+      "row_no": 28,
+      "product_idx": "1214",
+      "option_name": "저당 제육 20팩",
+      "field": "member_purchase_price_krw",
+      "before": 41750,
+      "after": 39900,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 28,
+      "product_idx": "1214",
+      "option_name": "저당 제육 20팩",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 41500,
+      "after": 39800,
+      "reason": "회원가 5% 할인 적용 후 가격순서 유지를 위해 센터/선생님가를 회원가 아래로 재조정"
+    },
+    {
+      "row_no": 46,
+      "product_idx": "1125",
+      "option_name": "5 Set (100g당 1593원 / 35개)",
+      "field": "member_purchase_price_krw",
+      "before": 55478,
+      "after": 52960,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 46,
+      "product_idx": "1125",
+      "option_name": "5 Set (100g당 1593원 / 35개)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 55200,
+      "after": 52800,
+      "reason": "회원가 5% 할인 적용 후 가격순서 유지를 위해 센터/선생님가를 회원가 아래로 재조정"
+    },
+    {
+      "row_no": 47,
+      "product_idx": "1125",
+      "option_name": "1 Set (1팩당 1800원 / 10개)",
+      "field": "member_purchase_price_krw",
+      "before": 17450,
+      "after": 17100,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 48,
+      "product_idx": "1125",
+      "option_name": "3 Set (1팩당 1663원 / 30개)",
+      "field": "member_purchase_price_krw",
+      "before": 48795,
+      "after": 47390,
+      "reason": "회원가 보정: 현재 홈페이지가 대비 최소 5% 할인 적용"
+    },
+    {
+      "row_no": 48,
+      "product_idx": "1125",
+      "option_name": "3 Set (1팩당 1663원 / 30개)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 47700,
+      "after": 47200,
+      "reason": "회원가 5% 할인 적용 후 가격순서 유지를 위해 센터/선생님가를 회원가 아래로 재조정"
+    },
+    {
+      "row_no": 55,
+      "product_idx": "675",
+      "option_name": "1. [12팩] 올인원10종+랜덤2팩(소스 5개)",
+      "field": "member_purchase_price_krw",
+      "before": null,
+      "after": 66400,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 55,
+      "product_idx": "675",
+      "option_name": "1. [12팩] 올인원10종+랜덤2팩(소스 5개)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": null,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 56,
+      "product_idx": "675",
+      "option_name": "2. [20팩] 올인원10종*2세트(소스 10개)",
+      "field": "member_purchase_price_krw",
+      "before": null,
+      "after": 109000,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 56,
+      "product_idx": "675",
+      "option_name": "2. [20팩] 올인원10종*2세트(소스 10개)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": null,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 57,
+      "product_idx": "675",
+      "option_name": "3. [18팩] 닭가슴살 6종*3세트(소스 15개)",
+      "field": "member_purchase_price_krw",
+      "before": null,
+      "after": 94100,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 57,
+      "product_idx": "675",
+      "option_name": "3. [18팩] 닭가슴살 6종*3세트(소스 15개)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": null,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 58,
+      "product_idx": "675",
+      "option_name": "4. [20팩] 프리미엄 4종*5세트(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": null,
+      "after": 111800,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 58,
+      "product_idx": "675",
+      "option_name": "4. [20팩] 프리미엄 4종*5세트(소스X)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": null,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 59,
+      "product_idx": "675",
+      "option_name": "5. [L사이즈] 오리지널 단백밥 20팩(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 101750,
+      "after": 98500,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 59,
+      "product_idx": "675",
+      "option_name": "5. [L사이즈] 오리지널 단백밥 20팩(소스X)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 99800,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 60,
+      "product_idx": "675",
+      "option_name": "6. 제육 10팩+불고기 10팩(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 110750,
+      "after": 111800,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 60,
+      "product_idx": "675",
+      "option_name": "6. 제육 10팩+불고기 10팩(소스X)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 103800,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    },
+    {
+      "row_no": 61,
+      "product_idx": "675",
+      "option_name": "7. [s사이즈]오리지널 단백밥 20팩(소스X)",
+      "field": "member_purchase_price_krw",
+      "before": 99300,
+      "after": 95700,
+      "reason": "회원가 설정: 현재 홈페이지가 대비 5% 할인 기준, 100원 단위 절사"
+    },
+    {
+      "row_no": 61,
+      "product_idx": "675",
+      "option_name": "7. [s사이즈]오리지널 단백밥 20팩(소스X)",
+      "field": "center_teacher_purchase_price_krw",
+      "before": 97800,
+      "after": "",
+      "reason": "사용자 요청: 상품ID 675는 센터가 없이 회원가만 설정"
+    }
+  ],
+  "summary": {
+    "product_count": 5,
+    "option_rows": 61,
+    "adjusted_row_count": 22,
+    "changed_field_count": 34,
+    "price_order_violations_after_adjustment": 0,
+    "rows_with_member_discount_rate": 61,
+    "rows_without_center_price": 7
+  },
+  "violations_after": []
+}
