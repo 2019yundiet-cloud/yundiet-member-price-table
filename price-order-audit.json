@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-06-09T00:56:40.985Z",
-  "current_homepage_price_policy": "현재 홈페이지가는 변경하지 않음",
+  "generated_at": "2026-06-09T03:44:00.983Z",
+  "current_homepage_price_policy": "현재 홈페이지가는 최신 확인값으로 반영",
   "requested_change_summary": [
     "상품ID 672: 회원가 5,740원 항목은 5,690원으로 변경",
     "상품ID 672: 회원가 6,090원 항목은 5,890원으로 변경",
@@ -325,11 +325,53 @@
   "summary": {
     "product_count": 5,
     "option_rows": 61,
-    "adjusted_row_count": 22,
-    "changed_field_count": 34,
+    "adjusted_row_count": 24,
+    "latest_changed_rows": 3,
     "price_order_violations_after_adjustment": 0,
     "rows_with_member_discount_rate": 61,
     "rows_without_center_price": 7
   },
-  "violations_after": []
+  "violations_after": [],
+  "latest_update": {
+    "requested_at": "2026-06-09T03:44:00.955Z",
+    "source": "사용자 제공 스크린샷 및 현재 상세페이지 확인",
+    "product_idx": "1125",
+    "parent_option": "[단백질 23g] 저당함박 세트",
+    "rule": "변경된 현재 홈페이지가 기준 회원가 5% 할인 재계산, 센터가는 기존보다 낮게 유지되는 경우 변경하지 않음",
+    "changed_rows": [
+      {
+        "row_no": 44,
+        "product_idx": "1125",
+        "parent_option": "[단백질 23g] 저당함박 세트",
+        "option_name": "1 Set (100g당 1860원 / 7개)",
+        "old_current_price_krw": 13020,
+        "new_current_price_krw": 22400,
+        "old_member_price_krw": 12360,
+        "new_member_price_krw": 21280,
+        "member_discount_rate_vs_current": "5.0%"
+      },
+      {
+        "row_no": 45,
+        "product_idx": "1125",
+        "parent_option": "[단백질 23g] 저당함박 세트",
+        "option_name": "3 Set (100g당 1790원 / 21개)",
+        "old_current_price_krw": 37590,
+        "new_current_price_krw": 56400,
+        "old_member_price_krw": 35695,
+        "new_member_price_krw": 53580,
+        "member_discount_rate_vs_current": "5.0%"
+      },
+      {
+        "row_no": 46,
+        "product_idx": "1125",
+        "parent_option": "[단백질 23g] 저당함박 세트",
+        "option_name": "5 Set (100g당 1593원 / 35개)",
+        "old_current_price_krw": 55755,
+        "new_current_price_krw": 83600,
+        "old_member_price_krw": 52960,
+        "new_member_price_krw": 79420,
+        "member_discount_rate_vs_current": "5.0%"
+      }
+    ]
+  }
 }
