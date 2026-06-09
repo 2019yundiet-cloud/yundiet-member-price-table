@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-09T03:44:00.983Z",
+  "generated_at": "2026-06-09T04:05:27.908Z",
   "current_homepage_price_policy": "현재 홈페이지가는 최신 확인값으로 반영",
   "requested_change_summary": [
     "상품ID 672: 회원가 5,740원 항목은 5,690원으로 변경",
@@ -326,52 +326,31 @@
     "product_count": 5,
     "option_rows": 61,
     "adjusted_row_count": 24,
-    "latest_changed_rows": 3,
+    "latest_changed_rows": 1,
     "price_order_violations_after_adjustment": 0,
     "rows_with_member_discount_rate": 61,
     "rows_without_center_price": 7
   },
   "violations_after": [],
   "latest_update": {
-    "requested_at": "2026-06-09T03:44:00.955Z",
-    "source": "사용자 제공 스크린샷 및 현재 상세페이지 확인",
+    "requested_at": "2026-06-09T04:05:27.881Z",
+    "source": "사용자 확인: 함박 1세트 판매가 19,530원으로 변경",
     "product_idx": "1125",
     "parent_option": "[단백질 23g] 저당함박 세트",
-    "rule": "변경된 현재 홈페이지가 기준 회원가 5% 할인 재계산, 센터가는 기존보다 낮게 유지되는 경우 변경하지 않음",
-    "changed_rows": [
-      {
-        "row_no": 44,
-        "product_idx": "1125",
-        "parent_option": "[단백질 23g] 저당함박 세트",
-        "option_name": "1 Set (100g당 1860원 / 7개)",
-        "old_current_price_krw": 13020,
-        "new_current_price_krw": 22400,
-        "old_member_price_krw": 12360,
-        "new_member_price_krw": 21280,
-        "member_discount_rate_vs_current": "5.0%"
-      },
-      {
-        "row_no": 45,
-        "product_idx": "1125",
-        "parent_option": "[단백질 23g] 저당함박 세트",
-        "option_name": "3 Set (100g당 1790원 / 21개)",
-        "old_current_price_krw": 37590,
-        "new_current_price_krw": 56400,
-        "old_member_price_krw": 35695,
-        "new_member_price_krw": 53580,
-        "member_discount_rate_vs_current": "5.0%"
-      },
-      {
-        "row_no": 46,
-        "product_idx": "1125",
-        "parent_option": "[단백질 23g] 저당함박 세트",
-        "option_name": "5 Set (100g당 1593원 / 35개)",
-        "old_current_price_krw": 55755,
-        "new_current_price_krw": 83600,
-        "old_member_price_krw": 52960,
-        "new_member_price_krw": 79420,
-        "member_discount_rate_vs_current": "5.0%"
-      }
-    ]
+    "option_name": "1 Set (100g당 1860원 / 7개)",
+    "before": {
+      "current_price_krw": 22400,
+      "member_purchase_price_krw": 21280,
+      "member_discount_vs_current_krw": 1120,
+      "center_teacher_margin_to_member_krw": 9580
+    },
+    "after": {
+      "current_price_krw": 19530,
+      "member_purchase_price_krw": 18550,
+      "member_discount_vs_current_krw": 980,
+      "member_discount_rate_vs_current": "5.0%",
+      "center_teacher_purchase_price_krw": 11700,
+      "center_teacher_margin_to_member_krw": 6850
+    }
   }
 }
